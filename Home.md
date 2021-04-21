@@ -10,4 +10,4 @@
 
 ### 데이터베이스 테이블 설계
  - [Aquery Tool stockking table only readable page](https://aquerytool.com:443/aquerymain/index/?rurl=254feb71-25f5-41ed-b260-ddfef7c36dc0&)
- - Password : 1phnu2
+   - Password : 1phnu2
